@@ -1,0 +1,1 @@
+"""Memoria local do Merlin."""

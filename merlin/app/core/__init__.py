@@ -1,0 +1,1 @@
+"""Core do Merlin."""

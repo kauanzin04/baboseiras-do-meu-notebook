@@ -1,0 +1,16 @@
+# Ambiente virtual
+.venv/
+
+# Configurações do VS Code
+.vscode/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Modelos grandes de IA
+*.pth
+
+# Builds
+build/
+dist/

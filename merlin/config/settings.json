@@ -1,0 +1,10 @@
+{
+  "browser_command": "start opera",
+  "browser_name": "Opera",
+  "voice_wake_word": "merlin",
+  "locale": "pt-BR",
+  "paths": {
+    "data_dir": "data",
+    "plugins_dir": "plugins"
+  }
+}
